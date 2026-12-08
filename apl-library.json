@@ -1,0 +1,20 @@
+{
+  "name": "inoutlists",
+  "package": "inoutlists",
+  "version": "1.0.0",
+  "title": "مكتبة inoutlists — مكتبة inoutlists للغة APL للغة APL",
+  "description": "مكتبة inoutlists للغة APL. كلمات عربية للغة APL تلف حزمة inoutlists.",
+  "entry": "inoutlists_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "inoutlists"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "inoutlists"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-inoutlists"
+}
