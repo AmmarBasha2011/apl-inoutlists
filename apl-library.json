@@ -3,7 +3,7 @@
  "package": "inoutlists",
  "version": "1.0.0",
  "title": "مكتبة inoutlists للغة APL",
- "description": "مكتبة inoutlists للغة APL. كلمات عربية للغة APL تلف حزمة inoutlists.",
+ "description": "تحليل قوائم العقوبات وتوحيد مصادرها بأسماء عربية: تفريغها إلى CSV.",
  "entry": "inoutlists_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
